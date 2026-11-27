@@ -65,7 +65,7 @@ src/
 
 <!-- Screenshot placeholder: add a screenshot of the running feed and a close-up showing the scroll container after capturing it locally. -->
 
-"Live demo: https://infinite-feed-8j9o.vercel.app"`
+Live demo: https://infinite-feed-8j9o.vercel.app
 
 ## Notes
 
