@@ -387,7 +387,7 @@ const Feed = () => {
                 <h2>{product.title}</h2>
                 <p className="description">{product.description}</p>
                 <p className="price">${product.price}</p>
-                <p>Stock:{product.stock}</p>
+                <p>Stock: {product.stock}</p>
               </div>
             );
           })}

@@ -65,9 +65,9 @@ src/
 
 <!-- Screenshot placeholder: add a screenshot of the running feed and a close-up showing the scroll container after capturing it locally. -->
 
-Live demo: `[Add deployed URL if one is available]`
+"Live demo: https://infinite-feed-8j9o.vercel.app"`
 
 ## Notes
 
 - The feed depends on network access to `https://dummyjson.com`.
-- The repository currently uses the default Vite-style project setup, so the screenshots and live URL should be added after local verification or deployment.
+
