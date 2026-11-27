@@ -309,7 +309,6 @@ const Feed = () => {
 
   return (
     <div>
-      <div class="projectTitle"></div>
       <header className="pageHeader">
         <h1>Infinite Feed</h1>
         <p>
@@ -388,7 +387,7 @@ const Feed = () => {
                 <h2>{product.title}</h2>
                 <p className="description">{product.description}</p>
                 <p className="price">${product.price}</p>
-                <p>in stock: {product.stock}</p>
+                <p>Stock:{product.stock}</p>
               </div>
             );
           })}
